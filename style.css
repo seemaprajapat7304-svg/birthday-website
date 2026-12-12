@@ -289,3 +289,10 @@ button { font-family: inherit; cursor: pointer; border: 0; }
 .progress {
   display: none !important;
 }
+
+.music-btn {
+  left: 18px !important;
+  right: auto !important;
+  bottom: 24px !important;
+  z-index: 9999 !important;
+}
