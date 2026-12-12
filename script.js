@@ -668,7 +668,7 @@ function runFx() {
 // ================== BACKGROUND MUSIC ==================
 // Add your own song as "music.mp3" in this folder. Without it, a soft
 // "Happy Birthday" tune is played. Music never starts on its own.
-var musicBtn = $("#musicBtn"), song = new Audio("music.mp3"), hasSong = true, playing = false, audioCtx, tuneTimer;
+var musicBtn = $("#musicBtn"), song = new Audio("music.mp3/dilruba.mpeg"), hasSong = true, playing = false, audioCtx, tuneTimer;
 song.loop = true;
 song.addEventListener("error", function () { hasSong = false; });
 var TUNE = [[392,1],[392,1],[440,2],[392,2],[523,2],[494,4],[392,1],[392,1],[440,2],[392,2],[587,2],[523,4],
