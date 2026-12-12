@@ -262,3 +262,26 @@ button { font-family: inherit; cursor: pointer; border: 0; }
   .plate { width: 100px; right: -2%; }
 }
 
+/* Photo के नीचे का खाली white area हटाने के लिए */
+.s8 .scrapbook .polaroid .cap {
+  display: none;
+}
+
+.s8 .scrapbook .polaroid {
+  padding: 12px;
+}
+
+
+/* Mobile पर photo boxes बड़े करने के लिए */
+@media (max-width: 820px) {
+  .s8 .scrapbook {
+    width: calc(100vw - 28px);
+    gap: 12px;
+  }
+
+  .s8 .scrapbook .polaroid {
+    width: calc((100vw - 40px) / 2);
+    box-sizing: border-box;
+    padding: 8px;
+  }
+}

@@ -10,33 +10,30 @@ var CONFIG = {
   totalSteps: 7,
   // Step 7 gallery: photo files inside the "images" folder + captions
   gallery7: [
-    { src: "images/sath ki.jpeg", cap: "Hamari Pehli Mulaqat ❤️" },
-    { src: "images/again sath ki.jpeg", cap: "Hamari Doosri Mulaqat ❤️" },
-
+    { src: "images/again sath ki.jpeg", cap: "Hamari Pehli Mulaqat ❤️" },
+    { src: "images/sath ki.jpeg", cap: "Hamari Doosri Mulaqat ❤️" },
     
     
   ],
   // Step 8 scrapbook photos (captions are editable on the page too)
   gallery8: [
-    { src: "images/mukaa.jpeg", cap:  " "},
-    { src: "images/payal.jpeg", cap: "" }
+    { src: "images/mukaa.jpeg"},
+    { src: "images/payal.jpeg"}
   ],
   // Step 8 memory cards — replace the placeholders with your real dates & memories
   moments: [
+    { ico: "🥰😘", title: "Hamari Pehli Baat 💬", date: "[21-6-2023]" },
     { ico: "💞", title: "Hamari Pehli Mulaqat ❤️", date: "[12-3-2026]" },
-    { ico: "💍", title: "Hamari Pehli Baat 💬", date: "[21-6-2023]" },
   ],
   // Step 7 love letter (typed out letter by letter)
   letter:
-    "\n\n" +
-    "Baby schi me , me na tumse bhut pyar krta hu hnaa \n\n" +
-    "Vo baat alg hai ki kbhi kbhi gusaa bhi bhut jldi ho jata hu ❤️\n\n" +
-    "But You are always my favourite person❤️\n\n" +
-    "I Love You Soooo Much ❤️❤️❤️❤️\n\n" +
-    "And again..... ❤️❤️❤️❤️\n\n" +
-    "Wish You a Very Very Happiest Birthday, Baby ! ❤️❤️\n\n" +
-    "Tum hmesa kush rho , or Muskurati rho..❤️❤️\n\n" +
-    "Tumhara Pyara ❤️\nSuresh ❤️"
+    "🎂🎉 Wish You a Very Very Happiest Birthday, Baby ! 🎂🎉🎊❤️ \n" +
+    "Tum hmesa kush rho aur aise hi Muskuratii rho..💖😘💝❤️\n\n" +
+    "You are always my favourite person❤️💝\n" +
+    "I Love You Soooo Much ❤️🥰😘\n\n" +
+    "Vo baat alg hai ki kbhi kbhi gusaa bhi bhut jldi ho jata hu 😁😜\n" +
+    "But trust me, tum mere liye bahut special ho... \n\n" +
+    "Tumhara Pyara ❤️\nSuresh🥰😘"
 };
 
 // Small helpers
