@@ -2,10 +2,9 @@
    Payal's Birthday Surprise — all the interactions
    Easy settings are at the top. Everything else is commented.
    ========================================================= */
-
 // ================== EASY SETTINGS ==================
 var CONFIG = {
-  pin: "5283",                 // <-- the 4-digit passcode (e.g. the day you met: "1402" = 14 Feb)
+  pin: "4358",                 // <-- the 4-digit passcode (e.g. the day you met: "1402" = 14 Feb)
   goldenSeconds: 5,            // how long Step 3 shows before moving on
   totalSteps: 7,
   // Step 7 gallery: photo files inside the "images" folder + captions
