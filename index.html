@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday Payal... ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,500;0,700;0,800;1,500&family=Poppins:wght@300;400;500;600&family=Dancing+Script:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Shared layers -->
+  <canvas id="fx"></canvas>                      <!-- confetti / fireworks layer -->
+  <button id="musicBtn" class="music-btn hidden" aria-label="Play music">♪</button>
+  <div id="progress" class="progress hidden">
+    <span id="progressText">STEP 2 OF 8</span>
+    <div id="progressHearts" class="progress-hearts"></div>
+  </div>
+
+  <!-- ================= STEP 01 : PASSWORD ================= -->
+  <section class="screen s1 active" id="s1">
+    <div class="hearts-bg"></div>
+    <div class="s1-wrap">
+      <div class="s1-left">
+        <h1 class="unlock-title">Ek Chota sa<span>Tohfa Tumhare Naam</span></h1>
+        <div class="photo-frame">
+          <svg class="scallop-ring" viewBox="0 0 200 200" aria-hidden="true"></svg>
+          <div class="bow">🎀</div>
+          <img src="images/main logo.jpeg" alt="Payal" class="frame-photo" data-placeholder="payal.jpg" />
+        </div>
+      </div>
+
+      <div class="s1-right">
+        <div class="scallop-card" id="pinCard">
+          <div class="card-inner">
+            <h2 class="pin-title">Chlo baby.......<br>Apne Surprise Ki Chaabi Dalo</h2>
+            <div class="pin-boxes" id="pinBoxes">
+              <span></span><span></span><span></span><span></span>
+            </div>
+            <div class="keypad" id="keypad">
+              <button data-k="1">1</button><button data-k="2">2</button><button data-k="3">3</button>
+              <button data-k="4">4</button><button data-k="5">5</button><button data-k="6">6</button>
+              <button data-k="7">7</button><button data-k="8">8</button><button data-k="9">9</button>
+              <button data-k="clear" class="small">CLEAR</button><button data-k="0">0</button><button data-k="back" class="small" aria-label="Backspace">⌫</button>
+            </div>
+            <button class="btn-enter" id="enterBtn">ENTER</button>
+            <p class="pin-hint"><!--♥ Tum Meri Zindagi Ka Sabse Pyara Hissa Ho--> ♥ </p>
+            <p class="pin-error" id="pinError"></p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="unlock-success" id="unlockSuccess">
+      <div class="success-hearts"></div>
+      <p>A little surprise is waiting for you! ❤️</p>
+    </div>
+  </section>
+
+  <!-- ================= STEP 02 : GOLDEN SURPRISE ================= -->
+  <section class="screen s3" id="s2">
+    <div class="rays"></div>
+    <div class="glow"></div>
+    <div class="gold-dust"></div>
+    <div class="content">
+      <p class="gold-small">Something Beautiful Is About to Begin...</p>
+      <h2 class="gold-big">Get Ready, Birthday Girl! ❤️</h2>
+      <div class="gold-heart">❤</div>
+    </div>
+  </section>
+
+  <!-- ================= STEP 03 : HAPPY BIRTHDAY + HEART TREE ================= -->
+  <section class="screen s4" id="s3">
+    <div class="hearts-bg"></div>
+    <div class="s4-wrap">
+      <div class="s4-left">
+        <h1 class="hb-title"><span>JANAMDIN KI</span><span>DHER SAARI ,</span><span>SHUBHKAMNAYEIN!</span><span>PAYAL!</span></h1>
+        <p class="hb-sub">Today is all about you, my love! ❤️</p>
+        <button class="btn-pink hidden-btn" id="toS5">Abhi to Surprise baaki hai❤️</button>
+      </div>
+      <div class="s4-right">
+        <canvas id="treeCanvas"></canvas>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= STEP 04 : CANDLES ================= -->
+  <section class="screen s5" id="s4">
+    <div class="hearts-bg"></div>
+    <div class="sparkles"></div>
+    <div class="content">
+      <h2 class="title-script">Maango Ek Wish , Dil Se ! ✨</h2>
+      <p class="sub">Aur in jalti hue candles ko bujhao</p>
+      <p class="counter" id="candleCounter">3 Baaki hai </p>
+      <div class="cake-stage" id="cake5"></div>
+    </div>
+    <div class="celebrate-overlay" id="wishDone">
+      <h2 class="yay">Yayyy Payal! ❤️</h2>
+      <p class="yay-sub">Tumhari Sari Ichchhayein poori hon! ✨</p>
+      <button class="btn-pink glow-btn" id="toS6">Abbb Cake ki bari.. 🎂</button>
+    </div>
+  </section>
+
+  <!-- ================= STEP 05 : CAKE CUTTING ================= -->
+  <section class="screen s6" id="s5">
+    <div class="hearts-bg"></div>
+    <div class="sparkles"></div>
+    <div class="content">
+      <h2 class="title-script" id="cutTitle">Ab tumhara birthday cake cut karne ka time aa gya , Baby! ❤️</h2>
+      <p class="sub" id="cutSub" style="display: none"> A little sweetness for someone special. 🎂</p>
+      <div class="cut-area">
+        <div class="cake-stage" id="cake6"></div>
+        <div class="knife" id="knife"><div class="blade"></div><div class="handle"></div></div>
+        <div class="plate" id="plate"></div>
+      </div>
+      <button class="btn-pink" id="cutBtn">Chalo Cake Cut Karein 🎂</button>
+      <button class="btn-pink hidden-btn" id="toS7">Chalo, Ab Dil Ki Baat Suno ❤️</button>
+    </div>
+  </section>
+
+  <!-- ================= STEP 06 : LOVE LETTER + MEMORIES ================= -->
+  <section class="screen s7 scroll" id="s6">
+    <div class="hearts-bg"></div>
+    <div class="petals"></div>
+    <div class="content">
+      <div class="env-intro" id="envIntro">
+        <h2 class="title-script">Ek Chota Sa Letter, Sirf Tumhare Liye 💌</h2>
+        <p class="sub">Kuch baatein jo me tumhe dil se kehna chahta hoon… ❤️</p>
+        <div class="envelope" id="envelope">
+          <div class="env-back"></div>
+          <div class="env-letter"></div>
+          <div class="env-front"></div>
+          <div class="env-flap"></div>
+          <div class="wax">❤</div>
+        </div>
+        <button class="btn-pink" id="openLetter">Open Your Letter ❤️</button>
+      </div>
+
+      <div class="love-letter hidden" id="loveLetter">
+        <h3 class="ll-title">Merii Pyaari si Babyyy ❤️</h3>
+        <p class="ll-text" id="llText"></p>
+        <p class="tap-skip" id="tapSkip">tap to show the whole letter</p>
+      </div>
+
+      <div class="memories hidden" id="memories7">
+        <h3 class="sec-title">Tumhare sath ke kuch pal 📸</h3>
+        <div class="polaroids" id="gallery7"></div>
+        <div class="final-msg">
+          <div class="big-heart">❤</div>
+          <p class="fm-quote">Agr tum sath ho to life is so beautiful .❤️</p>
+          <p class="fm-hb">Happy Birthday Once Again, Darling...! 🎂</p>
+          <button class="btn-pink" id="toS8">One Last Thing... ❤️</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= STEP 07 : FOREVER STORY ================= -->
+  <section class="screen s8 scroll" id="s7">
+    <div class="hearts-bg"></div>
+    <div class="petals"></div>
+    <div class="content">
+      <h3 class="sec-title">Tumhari kuch Photos... 📸</h3>
+      <p class="edit-note"></p>
+      <div class="polaroids scrapbook" id="gallery8"></div>
+
+      <h3 class="sec-title">Little Moments, Big Memories ❤️</h3>
+      <div class="moments" id="moments"></div>
+
+      <div class="final-letter">
+        <p class="fl-strong">Happy Birthday, To My Love... ❤️</p>
+      </div>
+
+      <div class="finale" id="finale">
+        <div class="finale-heart">
+          <span>❤</span>
+        </div>
+        <h1 class="finale-title">HAPPY BIRTHDAY PAYAL!</h1>
+        <button class="btn-pink glow-btn" id="replay">Replay Our Surprise ❤️</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox for photos -->
+  <div class="lightbox" id="lightbox">
+    <button class="lb-close" aria-label="Close">✕</button>
+    <img id="lbImg" alt="" />
+    <p id="lbCap"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
