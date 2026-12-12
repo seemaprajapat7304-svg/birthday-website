@@ -5,7 +5,7 @@
 
 // ================== EASY SETTINGS ==================
 var CONFIG = {
-  pin: "1234",                 // <-- the 4-digit passcode (e.g. the day you met: "1402" = 14 Feb)
+  pin: "5283",                 // <-- the 4-digit passcode (e.g. the day you met: "1402" = 14 Feb)
   goldenSeconds: 5,            // how long Step 3 shows before moving on
   totalSteps: 7,
   // Step 7 gallery: photo files inside the "images" folder + captions
