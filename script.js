@@ -23,7 +23,7 @@ var CONFIG = {
   ],
   // Step 8 memory cards — replace the placeholders with your real dates & memories
   moments: [
-    { ico: "💞", title: "Hamari Pehli Mulaqat ❤️", date: "[12-3-2027]" },
+    { ico: "💞", title: "Hamari Pehli Mulaqat ❤️", date: "[12-3-2026]" },
     { ico: "💍", title: "Hamari Pehli Baat 💬", date: "[21-6-2023]" },
   ],
   // Step 7 love letter (typed out letter by letter)
