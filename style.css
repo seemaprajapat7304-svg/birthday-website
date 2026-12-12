@@ -247,7 +247,10 @@ button { font-family: inherit; cursor: pointer; border: 0; }
   .s4-wrap { flex-direction: column; padding: 80px 20px 20px; text-align: center; }
   .s4-left { flex: none; }
   .s4-right { width: 100%; flex: 1; min-height: 0; }
-  .hb-title { font-size: clamp(40px, 12vw, 64px); }
+  .hb-title {
+  font-size: clamp(30px, 9vw, 40px);
+  line-height: 1.05;
+}
   .hb-sub { font-size: 26px; }
   .s4 .btn-pink { margin-top: 14px; }
   .paper { padding: 40px 22px 26px; }
