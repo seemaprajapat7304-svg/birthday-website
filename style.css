@@ -285,3 +285,7 @@ button { font-family: inherit; cursor: pointer; border: 0; }
     padding: 8px;
   }
 }
+
+.progress {
+  display: none !important;
+}
